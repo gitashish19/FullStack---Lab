@@ -1,4 +1,4 @@
-# 💻 Full Stack Development
+# 💻 Full Stack Lab
 
 Welcome to my Full Stack Development repository!
 
